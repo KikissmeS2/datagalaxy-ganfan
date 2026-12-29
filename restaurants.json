@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-26",
+  "updated": "2026-12-29",
   "note": "人均价格与营业时间为公开渠道综合参考值，以餐厅当日公布为准。",
   "restaurants": [
     {
@@ -2245,6 +2245,315 @@
       "tips": "晚市18:00开、营业到凌晨2点，庙街宵夜好去处；手切本地肥牛拼盘约$298，人多必点；建议提前订位。",
       "lat": 22.30423,
       "lng": 114.16969
+    },
+    {
+      "id": "tungpo",
+      "name": "东宝小馆",
+      "en": "Tung Po Restaurant",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "粤式大排档 / 海鲜",
+      "cui": [
+        "粤菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 17:30–23:00",
+      "address": "湾仔谢斐道303号凯联KONNECT 2楼",
+      "mtr": "会展站A2出口步行约9分钟",
+      "phone": "2880 9399",
+      "dishes": [
+        "风沙鸡",
+        "墨汁墨鱼丸意面",
+        "花螺"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "東寶小館",
+        "只开晚市"
+      ],
+      "private_room": false,
+      "images": [
+        "images/tungpo-1.jpg",
+        "images/tungpo-2.jpg"
+      ],
+      "intro": "东宝从北角搬到湾仔，招牌是镬气小炒和用碗喝啤酒。晚市音乐声大，适合团队庆功。",
+      "tips": "订位可另拨2880 5224。先点风沙鸡和墨汁面，海鲜问清每两价格和整份重量再下单。",
+      "lat": 22.279577,
+      "lng": 114.178193,
+      "source": "https://www.openrice.com/en/hongkong/r-tung-po-restaurant-wan-chai-guangdong-seafood-r772781"
+    },
+    {
+      "id": "yixin",
+      "name": "益新美食馆",
+      "en": "Yixin Restaurant",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "传统粤菜 / 点心",
+      "cui": [
+        "粤菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 11:30–16:30、18:00–23:30",
+      "address": "湾仔轩尼诗道48–62号上海实业大厦地铺及地库",
+      "mtr": "湾仔站B1出口步行约3分钟",
+      "phone": "2834 9963",
+      "dishes": [
+        "琵琶鸭",
+        "西柠鸡",
+        "大良炒鲜奶",
+        "凤凰焗鱼肠"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "益新美食館",
+        "老字号"
+      ],
+      "private_room": true,
+      "images": [
+        "images/yixin-1.jpg",
+        "images/yixin-2.jpg"
+      ],
+      "intro": "想带同事试老派粤菜，琵琶鸭和大良炒鲜奶一脆一软，适合围桌分食。",
+      "tips": "订位时先问预订菜。包厢标示低消HK$5,000，十人分摊已超每位400，控预算选大厅。",
+      "lat": 22.277374,
+      "lng": 114.170863,
+      "source": "https://www.openrice.com/zh/hongkong/r-%E7%9B%8A%E6%96%B0%E7%BE%8E%E9%A3%9F%E9%A4%A8-%E7%81%A3%E4%BB%94-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-%E9%BB%9E%E5%BF%83-r26228"
+    },
+    {
+      "id": "laoshanghai",
+      "name": "老上海饭店",
+      "en": "Hong Kong Lao Shang Hai Restaurant",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "上海本帮菜 / 点心",
+      "cui": [
+        "江浙沪菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 11:00–14:30、17:30–22:00",
+      "address": "湾仔轩尼诗道288号英皇集团中心1楼101–104号铺",
+      "mtr": "湾仔站A3出口",
+      "phone": "2827 9339",
+      "dishes": [
+        "蟹粉小笼包",
+        "熏蛋",
+        "酸辣汤",
+        "高力豆沙"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "老上海飯店",
+        "小笼包"
+      ],
+      "private_room": false,
+      "images": [
+        "images/laoshanghai-1.jpg",
+        "images/laoshanghai-2.jpg"
+      ],
+      "intro": "前身是老正兴，午市可以点几笼上海点心搭配冷盘，少人也容易点菜。",
+      "tips": "小笼包按人数分，想尝蟹粉又要控制预算，先点一笼分享，整只大闸蟹另问时价。",
+      "lat": 22.277627,
+      "lng": 114.176885,
+      "source": "https://www.openrice.com/zh/hongkong/r-%E8%80%81%E4%B8%8A%E6%B5%B7%E9%A3%AF%E5%BA%97-%E7%81%A3%E4%BB%94-%E6%BB%AC%E8%8F%9C-%E4%B8%8A%E6%B5%B7-%E9%BB%9E%E5%BF%83-r613478"
+    },
+    {
+      "id": "zhejiang",
+      "name": "浙江轩",
+      "en": "Zhejiang Heen",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "浙江菜 / 上海菜",
+      "cui": [
+        "江浙沪菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 11:30–15:30、17:30–22:30",
+      "address": "湾仔骆克道300–306号浙江兴业大厦1–3楼",
+      "mtr": "湾仔站A2出口步行约7分钟",
+      "phone": "2877 9011",
+      "dishes": [
+        "长江熏鱼",
+        "龙须桂鱼",
+        "灌汤小笼包",
+        "高力豆沙"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "浙江軒",
+        "米其林"
+      ],
+      "private_room": false,
+      "images": [
+        "images/zhejiang-1.jpg",
+        "images/zhejiang-2.jpg"
+      ],
+      "intro": "浙江同乡会经营的江浙菜馆，冷盘、鱼菜到甜点都能点出一桌江南风味。",
+      "tips": "先上熏鱼和小笼包，桂鱼先问大小及价格。高力豆沙趁热吃，宜临近吃完再叫。",
+      "lat": 22.278597,
+      "lng": 114.177606,
+      "source": "https://www.openrice.com/zh/hongkong/r-%E6%B5%99%E6%B1%9F%E8%BB%92-%E7%81%A3%E4%BB%94-%E6%B1%9F%E6%B5%99%E8%8F%9C-r77406"
+    },
+    {
+      "id": "liufookwk",
+      "name": "留家厨房",
+      "en": "Kin’s Kitchen",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "传统粤菜 / 烟熏菜",
+      "cui": [
+        "粤菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 12:00–15:00、18:00–22:00",
+      "address": "湾仔轩尼诗道314–324号W Square 5楼",
+      "mtr": "铜锣湾站A出口步行约9分钟",
+      "phone": "2571 0913",
+      "dishes": [
+        "留家烟熏鸡",
+        "太史戈渣",
+        "留家叉烧",
+        "虾饺"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "留家廚房",
+        "传统粤菜"
+      ],
+      "private_room": true,
+      "images": [
+        "images/liufookwk-1.jpg",
+        "images/liufookwk-2.jpg"
+      ],
+      "intro": "主打传统粤菜，烟熏鸡香气突出，太史戈渣外脆内软，适合带外地同事尝鲜。",
+      "tips": "订位时确认烟熏鸡份量和包厢低消。先点鸡、叉烧和时蔬，再按人数加菜。",
+      "lat": 22.278183,
+      "lng": 114.178386,
+      "source": "https://www.openrice.com/zh/hongkong/r-%E7%95%99%E5%AE%B6%E5%BB%9A%E6%88%BF-%E7%81%A3%E4%BB%94-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-%E6%B5%B7%E9%AE%AE-r123506"
+    },
+    {
+      "id": "sijie",
+      "name": "四姐川菜",
+      "en": "Sijie Sichuan Restaurant",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "四川私房菜",
+      "cui": [
+        "川菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "周一至六11:30–14:30、18:30–22:30，周日及公众假期仅晚市18:30–22:30",
+      "address": "铜锣湾耀华街3号百乐中心10楼",
+      "mtr": "铜锣湾站A出口步行约4分钟",
+      "phone": "2802 2250",
+      "dishes": [
+        "招牌四川凉面",
+        "重庆水煮鱼",
+        "蒜泥白肉",
+        "川式椒盐虾"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "四姐川菜馆",
+        "麻辣"
+      ],
+      "private_room": false,
+      "images": [
+        "images/sijie-1.jpg",
+        "images/sijie-2.jpg"
+      ],
+      "intro": "藏在铜锣湾楼上的川菜私房馆，适合喜欢麻辣口味的小团队。",
+      "tips": "先电话确认人数、套餐和辣度。周日及公众假期不安排午餐，结账备好现金或支付宝。",
+      "lat": 22.27768,
+      "lng": 114.182188,
+      "source": "https://www.openrice.com/en/hongkong/r-sijie-sichuan-restaurant-causeway-bay-sichuan-r121710"
+    },
+    {
+      "id": "laiskitchen",
+      "name": "美丽小厨",
+      "en": "Lai’s Kitchen",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "粤式小炒 / 煲仔饭",
+      "cui": [
+        "粤菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 12:00–16:00、17:00–次日01:30",
+      "address": "湾仔谭臣道105–111号豪富商业大厦1楼",
+      "mtr": "湾仔站A3出口步行约2分钟",
+      "phone": "6803 1818",
+      "dishes": [
+        "大红袍脆皮鸡",
+        "丽姐海陆空煲仔饭",
+        "黑醋鲜果咕噜肉"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "美麗小廚",
+        "宵夜",
+        "新店推荐"
+      ],
+      "private_room": false,
+      "images": [
+        "images/laiskitchen-1.jpg",
+        "images/laiskitchen-2.jpg"
+      ],
+      "intro": "发达叉烧团队的湾仔小馆。午市有简餐，晚上可以围桌吃现煲的饭和小炒。",
+      "tips": "落座先叫煲仔饭，等饭时分脆皮鸡和咕噜肉。加班后去记得问厨房最后落单时间。",
+      "lat": 22.27698,
+      "lng": 114.1737,
+      "source": "https://www.openrice.com/zh/hongkong/r-%E7%BE%8E%E9%BA%97%E5%B0%8F%E5%BB%9A-%E7%81%A3%E4%BB%94-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-r1024346"
+    },
+    {
+      "id": "tenshanghai",
+      "name": "十里洋场",
+      "en": "10 Shanghai",
+      "cats": [
+        "聚餐"
+      ],
+      "cuisines": "淮扬菜 / 上海菜",
+      "cui": [
+        "江浙沪菜"
+      ],
+      "price": "HK$201–400",
+      "hours": "每日 11:30–15:00、18:00–23:00",
+      "address": "铜锣湾新宁道1号利园三期B1层B01–B10号铺",
+      "mtr": "铜锣湾站F1出口步行约4分钟",
+      "phone": "2338 5500",
+      "dishes": [
+        "珍酒十里富贵鸡",
+        "脆煎灌汤小笼包",
+        "肉饼蒸膏蟹"
+      ],
+      "tags": [
+        "本期新增",
+        "中餐",
+        "十里洋場",
+        "利园三期"
+      ],
+      "private_room": false,
+      "images": [
+        "images/tenshanghai-1.jpg"
+      ],
+      "intro": "从利园二期迁到三期的淮扬菜馆，餐厅有老上海风格，适合请同事聚餐。",
+      "tips": "导航认准利园三期。订位先问富贵鸡是否需要预留，膏蟹按当天报价决定是否加点。",
+      "lat": 22.2784,
+      "lng": 114.1858,
+      "source": "https://www.openrice.com/zh/hongkong/r-%E5%8D%81%E9%87%8C%E6%B4%8B%E5%A0%B4-%E9%8A%85%E9%91%BC%E7%81%A3-%E6%B7%AE%E6%8F%9A%E8%8F%9C-r994038"
     }
   ]
 }

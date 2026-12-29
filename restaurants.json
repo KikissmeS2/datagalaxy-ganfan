@@ -176,7 +176,9 @@
       "tags": [
         "大厦内",
         "米其林星级品牌",
-        "宴客体面"
+        "宴客体面",
+        "五人聚餐",
+        "5人聚餐"
       ],
       "private_room": true,
       "images": [
@@ -568,7 +570,8 @@
       "name": "红花汇",
       "en": "The Hua Restaurant",
       "cats": [
-        "商务宴请"
+        "商务宴请",
+        "聚餐"
       ],
       "cuisines": "川菜 / 粤菜 / 潮州菜",
       "cui": [
@@ -591,7 +594,9 @@
       "tags": [
         "获奖名厨主理",
         "独立房间",
-        "90分钟点心放题"
+        "90分钟点心放题",
+        "五人聚餐",
+        "5人聚餐"
       ],
       "private_room": true,
       "images": [
@@ -1868,10 +1873,11 @@
     },
     {
       "id": "dynasty",
-      "name": "福满楼",
+      "name": "满福楼",
       "en": "Dynasty Restaurant (Renaissance Harbour View)",
       "cats": [
-        "商务宴请"
+        "商务宴请",
+        "聚餐"
       ],
       "cuisines": "粤菜 / 高级中餐",
       "cui": [
@@ -1891,7 +1897,11 @@
       "tags": [
         "米其林餐厅",
         "维港海景",
-        "八间私人厢房"
+        "八间私人厢房",
+        "滿福樓",
+        "福满楼",
+        "五人聚餐",
+        "5人聚餐"
       ],
       "private_room": true,
       "images": [
@@ -2349,7 +2359,9 @@
         "本期新增",
         "中餐",
         "老上海飯店",
-        "小笼包"
+        "小笼包",
+        "五人聚餐",
+        "5人聚餐"
       ],
       "private_room": false,
       "images": [
@@ -2554,6 +2566,54 @@
       "lat": 22.2784,
       "lng": 114.1858,
       "source": "https://www.openrice.com/zh/hongkong/r-%E5%8D%81%E9%87%8C%E6%B4%8B%E5%A0%B4-%E9%8A%85%E9%91%BC%E7%81%A3-%E6%B7%AE%E6%8F%9A%E8%8F%9C-r994038"
+    },
+    {
+      "id": "mingcourt",
+      "name": "明阁（湾仔）",
+      "en": "Ming Court, Wanchai",
+      "cats": [
+        "聚餐",
+        "商务宴请"
+      ],
+      "cuisines": "粤菜 / 烧味 / 点心",
+      "cui": [
+        "粤菜"
+      ],
+      "price": "HK$401–800",
+      "hours": "周一至五11:30–14:30，周末及公众假期11:00–15:00，每晚18:00–22:00",
+      "address": "湾仔港湾道23号鹰君中心2楼",
+      "mtr": "会展站B1出口步行约6分钟",
+      "phone": "2878 1212",
+      "dishes": [
+        "极品蜜汁叉烧",
+        "巧手醋香黑豚肉",
+        "明阁三小碟",
+        "鲜花椒蒸龙趸柳"
+      ],
+      "tags": [
+        "明閣",
+        "鹰君中心",
+        "本期新增",
+        "中餐",
+        "五人聚餐",
+        "5人聚餐"
+      ],
+      "private_room": true,
+      "images": [
+        "images/mingcourt-1.jpg",
+        "images/mingcourt-2.jpg"
+      ],
+      "intro": "鹰君中心的精致粤菜馆，适合正式聚餐。五人可用三小碟开场，再分叉烧、蒸鱼和时蔬。",
+      "tips": "订位认准湾仔店。包厢限至少4人，晚市标示每人低消HK$1,000，五人至少HK$5,000，订前确认加一及酒水。",
+      "lat": 22.281049,
+      "lng": 114.17486,
+      "source": "https://ph.openrice.com/zh/hongkong/r-%E6%98%8E%E9%96%A3-%E7%81%A3%E4%BB%94-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-%E7%87%92%E8%87%98-r645506"
+    }
+  ],
+  "closed": [
+    {
+      "name": "海都海鲜酒家（新鸿基中心2楼）",
+      "source": "https://www.openrice.com/zh/hongkong/r-%E6%B5%B7%E9%83%BD%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6-%E7%81%A3%E4%BB%94-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-%E6%B5%B7%E9%AE%AE-r3881"
     }
   ]
 }
